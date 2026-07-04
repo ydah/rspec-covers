@@ -1,0 +1,27 @@
+module RSpec
+  module Covers
+    VERSION: String
+
+    def self.configure: (?untyped rspec_config) { (Configuration) -> void } -> Configuration
+    def self.install!: (untyped rspec_config) -> void
+
+    class Configuration
+      attr_accessor strict: bool
+      attr_accessor risky: Symbol
+      attr_accessor mode: Symbol
+      attr_accessor undeclared: Symbol
+      attr_accessor allowlist: Array[String]
+      attr_accessor suggest: bool
+      attr_accessor validate_declarations: bool
+      attr_accessor validation_threshold: Float
+      attr_accessor json_events: bool
+      attr_accessor root: String
+      attr_accessor production_paths: Array[String]
+      attr_accessor report_path: String?
+    end
+  end
+end
+
+module Rspec
+  Covers: singleton(::RSpec::Covers)
+end

@@ -1,0 +1,6 @@
+module Minitest
+  module Covers
+    def self.configure: () { (::RSpec::Covers::Configuration) -> void } -> ::RSpec::Covers::Configuration
+    def self.install!: () -> void
+  end
+end

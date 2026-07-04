@@ -1,0 +1,26 @@
+{
+  "targets": {
+    "traceability.f1": 0.75,
+    "strict.recall": 0.90,
+    "checked.f1": 0.70
+  },
+  "examples": [
+    {
+      "id": "spec/services/user_creator_spec.rb[1:1]",
+      "covers": ["UserCreator#call"],
+      "risky": false,
+      "checked_locations": [
+        { "file": "app/services/user_creator.rb", "line": 12 }
+      ]
+    },
+    {
+      "id": "spec/services/user_creator_spec.rb[1:2]",
+      "covers": ["UserCreator#call"],
+      "risky": true,
+      "seeded": true,
+      "checked_locations": [
+        { "file": "app/services/user_creator.rb", "line": 18 }
+      ]
+    }
+  ]
+}

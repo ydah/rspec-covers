@@ -1,5 +1,8 @@
 # rspec-covers
 
+[![CI](https://github.com/ydah/rspec-covers/actions/workflows/main.yml/badge.svg)](https://github.com/ydah/rspec-covers/actions/workflows/main.yml)
+[![Gem Version](https://badge.fury.io/rb/rspec-covers.svg)](https://badge.fury.io/rb/rspec-covers)
+
 `rspec-covers` adds coverage intent metadata to RSpec examples.
 
 It lets a spec declare the production code it is responsible for with `covers`,

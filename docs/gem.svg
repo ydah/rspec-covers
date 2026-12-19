@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>rspec-covers</title>
-  <path fill="#5821a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#5b3bd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#54187b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#5b29d1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M25 40l10 10 21-23 M55 42v12H24V26h17" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>rspec-covers — Coverage umbrella</title>
+  <path stroke="#3E5C7A" stroke-width="6" fill="none" d="M50 8V81Q50 98 35 86L33 81"/>
+  <path fill="#139E88" d="M5 57Q12 15 50 14 90 15 95 57 82 46 67 57 50 46 33 57 19 46 5 57Z"/>
+  <path fill="#70D8A6" d="M33 57Q34 28 50 14 66 28 67 57 50 46 33 57Z"/>
+  <path stroke="#3C8CC8" stroke-width="4" fill="none" d="M17 12l-5 9M84 12l-5 9M94 24l-3 5"/>
 </svg>

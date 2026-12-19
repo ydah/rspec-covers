@@ -1,7 +1,26 @@
+<div align="center">
+
 # rspec-covers
 
-[![CI](https://github.com/ydah/rspec-covers/actions/workflows/main.yml/badge.svg)](https://github.com/ydah/rspec-covers/actions/workflows/main.yml)
-[![Gem Version](https://badge.fury.io/rb/rspec-covers.svg)](https://badge.fury.io/rb/rspec-covers)
+<p align="center">
+  <a href="https://rubygems.org/gems/rspec-covers"><img src="https://img.shields.io/gem/v/rspec-covers?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/rspec-covers"><img src="https://img.shields.io/gem/dt/rspec-covers?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="rspec-covers.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
+  <a href="https://github.com/ydah/rspec-covers/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rspec-covers/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/rspec-covers/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rspec-covers/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/rspec-covers/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rspec-covers/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://github.com/ydah/rspec-covers/issues"><img src="https://img.shields.io/github/issues/ydah/rspec-covers?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
+</p>
+
+</div>
 
 `rspec-covers` adds coverage intent metadata to RSpec examples.
 

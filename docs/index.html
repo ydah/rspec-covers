@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect tests to the code they cover | rspec-covers</title>
+  <meta name="description" content="RSpec coverage intent metadata, strict coverage checks, and traceability suggestions.">
+  <link rel="icon" href="./gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="./"><img src="./gem.svg" width="36" height="36" alt="">rspec-covers</a>
+    <a href="./reference/">Reference Guide</a><a href="https://github.com/ydah/rspec-covers">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1>Connect tests to the code they cover</h1>
+    <p>RSpec coverage intent metadata, strict coverage checks, and traceability suggestions.</p>
+    <div class="actions">
+      <a class="primary" href="#start">Get started <span aria-hidden="true">→</span></a>
+      <a href="./reference/">Reference Guide</a>
+    </div>
+  </div>
+  <div class="start" id="start">
+    <section>
+      <h2>Quick start</h2>
+      <p>Install from RubyGems with Ruby ≥ 3.2.0.</p>
+      <pre><code>gem install rspec-covers</code></pre>
+      <a href="https://github.com/ydah/rspec-covers#installation">Installation on GitHub</a>
+      <a href="https://rubygems.org/gems/rspec-covers">Releases on RubyGems</a>
+    </section>
+    <section class="example">
+      <h2>Example <small>Ruby</small></h2>
+      <pre tabindex="0"><code>RSpec.describe UserCreator, covers: UserCreator do
+  it "creates a user", covers: "UserCreator#call" do
+    expect(UserCreator.new(params).call).to be_persisted
+  end
+
+  it "notifies", covers: "UserCreator#call", uses: [Notifier, "User.create!"] do
+    expect(UserCreator.new(params).call).to be_success
+  end
+end</code></pre>
+      <a href="https://github.com/ydah/rspec-covers#usage">View example on main <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/rspec-covers">RubyGems</a>
+  <a href="https://github.com/ydah/rspec-covers#readme">README</a>
+  <a href="https://github.com/ydah/rspec-covers/issues">Issues</a>
+</footer>
+</body>
+</html>
